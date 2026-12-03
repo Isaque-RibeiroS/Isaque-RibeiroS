@@ -1,4 +1,4 @@
-## Me chamo Isaque, tenho 19 anos. Atualmente estou direcionando meus estudos para a área de desenvolvimento back-end, mas também procuro me informar nos mais diversos conteúdos relacionados a TI.
+## Atualmente estou direcionando meus estudos para a área de desenvolvimento back-end, mas também procuro me informar nos mais diversos conteúdos relacionados a TI.
 
 ##  💻 Tecnologias
 
