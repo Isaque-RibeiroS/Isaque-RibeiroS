@@ -1,5 +1,4 @@
-## Olá! Tudo tranquilo? ☕ 
-### Me chamo Isaque, tenho 19 anos. Atualmente estou direcionando meus estudos para a área de desenvolvimento, mas também procuro me informar nas mais diversas áreas relacionadas a TI.
+## Me chamo Isaque, tenho 19 anos. Atualmente estou direcionando meus estudos para a área de desenvolvimento back-end, mas também procuro me informar nos mais diversos conteúdos relacionados a TI.
 
 ##  💻 Tecnologias
 
@@ -9,24 +8,6 @@
   style="padding-right: 20px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"       
   />
-  <img 
-  align="left"
-  width="50px"
-  style="padding-right: 20px;"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-  />
-   <img
-   align="left"
-   width="50px"
-   style="padding-right: 20px;"
-   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-   />
-   <img 
-   align="left"
-   width="50px"
-   style="padding-right: 20px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-    />
    <img 
    align="left"
    width="50px"
